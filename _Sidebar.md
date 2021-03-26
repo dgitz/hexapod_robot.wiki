@@ -1,3 +1,4 @@
 * [Setup](https://github.com/dgitz/hexapod_robot/wiki/Setup)
-* Usage
+* General Usage
 * Simulation
+  * [Simulation Usage Instructions](https://github.com/dgitz/hexapod_robot/wiki/Simulation-Usage)
