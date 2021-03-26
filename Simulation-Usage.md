@@ -1,4 +1,4 @@
-# Usage Instructions
+# Simulation Usage Instructions
 
 ## Launching
 `roslaunch phantomx_gazebo phantomx_gazebo.launch`
