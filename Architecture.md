@@ -1,0 +1,1 @@
+![](https://github.com/dgitz/hexapod_robot/blob/master/docs/Architecture/SystemArchitecture.png)
