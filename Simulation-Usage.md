@@ -4,7 +4,7 @@
 `roslaunch phantomx_gazebo phantomx_gazebo.launch`
 
 ## Closing Gazebo
-To close Gazebo quickly, do the following from the `hexapod_robot/src/` directory:
+To close Gazebo quickly, do the following from the `hexapod_robot/src/` directory:\
 `./scripts/kill_gazebo.sh`
 
 
