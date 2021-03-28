@@ -1,3 +1,4 @@
+* [Architecture](https://github.com/dgitz/hexapod_robot/wiki/Architecture)
 * [Setup](https://github.com/dgitz/hexapod_robot/wiki/Setup)
 * General Usage
 * Simulation
