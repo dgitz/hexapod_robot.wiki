@@ -1,6 +1,10 @@
 # Introduction
 
 # Design Goals
+* Investigate Hexapod Robot walking motions
+* Mapping of indoor enviornments (SLAM)
+* Improvements to Navigation Planning Stack (beyond move_base)
+* Pose development
 
 # Risks
 * Model of Hexapod Robot:
