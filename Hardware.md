@@ -9,5 +9,7 @@
 
 
 # Actuators
+  * [Dynamixel AX-12A Robot Actuator](https://www.trossenrobotics.com/dynamixel-ax-12-robot-actuator.aspx)
+    * Need to work on elec circuitry, driver software
 
 # Sensors
