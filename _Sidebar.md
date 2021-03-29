@@ -1,4 +1,4 @@
-* [Overview](https://github.com/dgitz/hexapod_robot/wiki/Overview)
+* [Overview](https://github.com/dgitz/hexapod_robot/wiki)
 * [Architecture](https://github.com/dgitz/hexapod_robot/wiki/Architecture)
 * [Setup](https://github.com/dgitz/hexapod_robot/wiki/Setup)
 * General Usage
