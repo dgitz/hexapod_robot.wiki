@@ -14,5 +14,5 @@
 [f2]: http://chart.apis.google.com/chart?cht=tx&chl=L_2=\sqrt{L_1^2%2B(z-z_1)^2}
 [f3]: http://chart.apis.google.com/chart?cht=tx&chl=\alpha=-atan(\frac{z-z_1}{L_1})
 [f4]: http://chart.apis.google.com/chart?cht=tx&chl=\alpha_2=-acos(\frac{L_{Tibia}^2-L_{Femur}^2-L_2^2}{-2L_{Femur}L_{Tibia}})
-[f5]: http://chart.apis.google.com/chart?cht=tx&chl=\gamma_femur=\alpha-\alpha_2
-[f6]: http://chart.apis.google.com/chart?cht=tx&chl=\gamma_tibia=acos(\frac{L_2^2-L_{Femur}^2-L_{Tibia}^2}{-2L_{Femur}L_{Tibia}})-\pi
+[f5]: http://chart.apis.google.com/chart?cht=tx&chl=\gamma_{femur}=\alpha-\alpha_2
+[f6]: http://chart.apis.google.com/chart?cht=tx&chl=\gamma_{tibia}=acos(\frac{L_2^2-L_{Femur}^2-L_{Tibia}^2}{-2L_{Femur}L_{Tibia}})-\pi
