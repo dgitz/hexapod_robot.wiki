@@ -2,7 +2,7 @@
 
 # Derivation
 ## Forward Kinematics
-![f_Pfemur]\
+![f_L1]\
 
 ## Inverse Kinematics
 ![f_L1]\
