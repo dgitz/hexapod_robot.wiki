@@ -5,4 +5,4 @@
 ![f1]
 
 
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=L_1=a^2%2Bb^2=c^2
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=L_1=\sqrt{x_1^2%2y_1^2}-LCoaxa
