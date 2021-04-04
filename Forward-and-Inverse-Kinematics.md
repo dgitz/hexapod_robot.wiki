@@ -5,4 +5,4 @@
 ![f1]
 
 
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=L_1=1-1
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=L_1=1+1
