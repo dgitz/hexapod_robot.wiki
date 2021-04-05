@@ -2,7 +2,9 @@
 
 # Derivation
 ## Forward Kinematics
-![f_Pfemur]
+![f_Pfemur]\
+![f_Ptibia]\
+![f_Pfoot]
 
 ## Inverse Kinematics
 ![f_L1]\
@@ -14,6 +16,8 @@
 ![f_gamma_coaxa]
 
 [f_Pfemur]: http://chart.apis.google.com/chart?cht=tx&chl=P_{Femur}=P_{Coaxa}%2BL_{Coaxa}\begin{bmatrix}sin(\gamma_{coaxa})%5C%5Ccos(\gamma_{coaxa})%5C%5C0\end{bmatrix}
+[f_Ptibia]: http://chart.apis.google.com/chart?cht=tx&chl=P_{Tibia}=P_{Femur}%2BL_{Femur}\begin{bmatrix}sin(\gamma_{coaxa})%5C%5Ccos(\gamma_{coaxa})%5C%5C0\end{bmatrix}
+[f_Pfoot]: http://chart.apis.google.com/chart?cht=tx&chl=P_{Foot}=P_{Tibia}%2BL_{Tibia}\begin{bmatrix}sin(\gamma_{coaxa})%5C%5Ccos(\gamma_{coaxa})%5C%5C0\end{bmatrix}
 
 [f_L1]: http://chart.apis.google.com/chart?cht=tx&chl=L_1=\sqrt{x_1^2%2By_1^2}-L_{Coaxa}
 [f_L2]: http://chart.apis.google.com/chart?cht=tx&chl=L_2=\sqrt{L_1^2%2B(z-z_1)^2}
