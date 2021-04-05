@@ -1,5 +1,6 @@
 # Geometry Description
 ![](https://www.dropbox.com/s/q8wwa17fl3p20a3/LegGeometryYZPlane.png?raw=1)
+![](https://www.dropbox.com/s/pgx30zz39t074y3/LegGeometryXYPlane.png?raw=1)
 # Derivation
 ## Forward Kinematics
 ![f_Pfemur]\
