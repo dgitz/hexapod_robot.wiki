@@ -13,7 +13,7 @@
 ![f_gamma_tibia]\
 ![f_gamma_coaxa]
 
-[f_Pfemur]: http://chart.apis.google.com/chart?cht=tx&chl=P_{Femur}=P_{Coaxa}%2BL_{Coaxa}\begin{bmatrix}1%5C%5C2\end{bmatrix}
+[f_Pfemur]: http://chart.apis.google.com/chart?cht=tx&chl=P_{Femur}=P_{Coaxa}%2BL_{Coaxa}\begin{bmatrix}1%5C%5C2%5C%5C3\end{bmatrix}
 
 [f_L1]: http://chart.apis.google.com/chart?cht=tx&chl=L_1=\sqrt{x_1^2%2By_1^2}-L_{Coaxa}
 [f_L2]: http://chart.apis.google.com/chart?cht=tx&chl=L_2=\sqrt{L_1^2%2B(z-z_1)^2}
