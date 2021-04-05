@@ -3,8 +3,11 @@
 ![](https://www.dropbox.com/s/pgx30zz39t074y3/LegGeometryXYPlane.png?raw=1)
 # Derivation
 ## Forward Kinematics
+Calculate the Position of the Femur Joint.
 ![f_Pfemur]\
+Calculate the Position of the Tibia Joint
 ![f_Ptibia]\
+Calculate the Position of the Foot
 ![f_Pfoot]
 
 ## Inverse Kinematics
