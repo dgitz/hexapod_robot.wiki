@@ -3,15 +3,17 @@
 ![](https://www.dropbox.com/s/pgx30zz39t074y3/LegGeometryXYPlane.png?raw=1)
 # Derivation
 ## Forward Kinematics
-Calculate the Position of the Femur Joint.
+Calculate the Position of the Femur Joint.\
 ![f_Pfemur]\
-Calculate the Position of the Tibia Joint
+Calculate the Position of the Tibia Joint\
 ![f_Ptibia]\
-Calculate the Position of the Foot
+Calculate the Position of the Foot\
 ![f_Pfoot]
 
 ## Inverse Kinematics
+Calculate the distance from the Femur Joint to the desired end location, projected on the ground.\
 ![f_L1]\
+Calculate the distance from the Femur Joint to the desired end location in 3D Space.  NOTE: If this value is Larger than the length of the Femur Link + the length of the Tibia Link, this desired end location is not feasible.\
 ![f_L2]\
 ![f_alpha]\
 ![f_alpha2]\
