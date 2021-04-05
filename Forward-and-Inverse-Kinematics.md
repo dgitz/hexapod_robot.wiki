@@ -15,10 +15,15 @@ Calculate the distance from the Femur Joint to the desired end location, project
 ![f_L1]\
 Calculate the distance from the Femur Joint to the desired end location in 3D Space.  NOTE: If this value is Larger than the length of the Femur Link + the length of the Tibia Link, this desired end location is not feasible.\
 ![f_L2]\
+Calculate the angle from the Coaxa Link to this virtual link.\
 ![f_alpha]\
+Calculate the angle from the Femur Link to this virtual link.  NOTE: It is assumed that this angle is always ABOVE the virtual link.\
 ![f_alpha2]\
+Calculate the angle from Coaxa Link to the Femur Link.\
 ![f_gamma_femur]\
+Calculate the angle from the Femur Link to the Tibia Link.\
 ![f_gamma_tibia]\
+Calculate the angle from the origin to the Coaxa Link.\
 ![f_gamma_coaxa]
 
 [f_Pfemur]: http://chart.apis.google.com/chart?cht=tx&chl=P_{Femur}=P_{Coaxa}%2BL_{Coaxa}\begin{bmatrix}sin(\gamma_{coaxa})%5C%5Ccos(\gamma_{coaxa})%5C%5C0\end{bmatrix}
